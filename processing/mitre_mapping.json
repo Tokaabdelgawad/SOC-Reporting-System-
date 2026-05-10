@@ -1,0 +1,47 @@
+{
+  "Brute Force Login": {
+    "tactic": "Credential Access",
+    "technique_id": "T1110",
+    "technique": "Brute Force"
+  },
+  "Suspicious PowerShell": {
+    "tactic": "Execution",
+    "technique_id": "T1059.001",
+    "technique": "PowerShell"
+  },
+  "DNS Tunneling": {
+    "tactic": "Command and Control",
+    "technique_id": "T1071.004",
+    "technique": "DNS"
+  },
+  "Malicious File Download": {
+    "tactic": "Execution",
+    "technique_id": "T1204.002",
+    "technique": "Malicious File"
+  },
+  "Privilege Escalation Attempt": {
+    "tactic": "Privilege Escalation",
+    "technique_id": "T1068",
+    "technique": "Exploitation for Privilege Escalation"
+  }
+}
+
+
+// 🛠 How to Build It
+// Identify your SIEM rules
+
+// Export or list all detection rule names from your ELK SIEM.
+
+// Normalize them (consistent naming).
+
+// Map to MITRE ATT&CK
+
+// Use the MITRE ATT&CK Navigator to find the correct tactic/technique IDs.
+
+// Assign each rule to the most relevant technique.
+
+// Store in JSON
+
+// Keep the file lightweight and easy to extend.
+
+// MSSPs can add/remove mappings per customer.
